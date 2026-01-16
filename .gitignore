@@ -131,3 +131,7 @@ dist
 
 # Replit debugger
 .breakpoints
+
+hf.db
+node_modules
+.env
